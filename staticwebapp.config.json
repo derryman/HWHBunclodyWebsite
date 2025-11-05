@@ -58,7 +58,12 @@
   ],
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["/images/*.{png,jpg,jpeg,gif,svg,webp}", "/styles/*.css", "/scripts/*.js"]
+    "exclude": [
+      "/*.{css,js,jpg,jpeg,png,gif,svg,webp,ico,woff,woff2,ttf,eot}",
+      "/images/*.{png,jpg,jpeg,gif,svg,webp}",
+      "/styles/*.css",
+      "/scripts/*.js"
+    ]
   },
   "mimeTypes": {
     ".json": "application/json",
@@ -68,10 +73,5 @@
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "DENY",
     "X-XSS-Protection": "1; mode=block"
-  },
-  "responseOverrides": {
-    "404": {
-      "rewrite": "/index.html"
-    }
   }
 }
