@@ -54,6 +54,71 @@
       "route": "/package-options",
       "serve": "/Packageoptions.html",
       "statusCode": 200
+    },
+    {
+      "route": "/sponsors",
+      "serve": "/sponsors.html",
+      "statusCode": 200
+    },
+    {
+      "route": "/index.html",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
+      "route": "/about.html",
+      "redirect": "/about",
+      "statusCode": 301
+    },
+    {
+      "route": "/contact.html",
+      "redirect": "/contact",
+      "statusCode": 301
+    },
+    {
+      "route": "/ClubDev.html",
+      "redirect": "/club-development",
+      "statusCode": 301
+    },
+    {
+      "route": "/ClubHistory.html",
+      "redirect": "/club-history",
+      "statusCode": 301
+    },
+    {
+      "route": "/Gallery.html",
+      "redirect": "/gallery",
+      "statusCode": 301
+    },
+    {
+      "route": "/Mission.html",
+      "redirect": "/mission",
+      "statusCode": 301
+    },
+    {
+      "route": "/ColinByrneBursary.html",
+      "redirect": "/colin-byrne-bursary",
+      "statusCode": 301
+    },
+    {
+      "route": "/OneClub.html",
+      "redirect": "/one-club",
+      "statusCode": 301
+    },
+    {
+      "route": "/Community.html",
+      "redirect": "/community",
+      "statusCode": 301
+    },
+    {
+      "route": "/sponsors.html",
+      "redirect": "/sponsors",
+      "statusCode": 301
+    },
+    {
+      "route": "/Packageoptions.html",
+      "redirect": "/package-options",
+      "statusCode": 301
     }
   ],
   "navigationFallback": {
