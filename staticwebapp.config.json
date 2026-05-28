@@ -2,63 +2,51 @@
   "routes": [
     {
       "route": "/",
-      "rewrite": "/index.html",
-      "statusCode": 200
+      "rewrite": "/index.html"
     },
     {
       "route": "/about",
-      "rewrite": "/about.html",
-      "statusCode": 200
+      "rewrite": "/about.html"
     },
     {
       "route": "/contact",
-      "rewrite": "/contact.html",
-      "statusCode": 200
+      "rewrite": "/contact.html"
     },
     {
       "route": "/club-development",
-      "rewrite": "/ClubDev.html",
-      "statusCode": 200
+      "rewrite": "/ClubDev.html"
     },
     {
       "route": "/club-history",
-      "rewrite": "/ClubHistory.html",
-      "statusCode": 200
+      "rewrite": "/ClubHistory.html"
     },
     {
       "route": "/gallery",
-      "rewrite": "/Gallery.html",
-      "statusCode": 200
+      "rewrite": "/Gallery.html"
     },
     {
       "route": "/mission",
-      "rewrite": "/Mission.html",
-      "statusCode": 200
+      "rewrite": "/Mission.html"
     },
     {
       "route": "/colin-byrne-bursary",
-      "rewrite": "/ColinByrneBursary.html",
-      "statusCode": 200
+      "rewrite": "/ColinByrneBursary.html"
     },
     {
       "route": "/one-club",
-      "rewrite": "/OneClub.html",
-      "statusCode": 200
+      "rewrite": "/OneClub.html"
     },
     {
       "route": "/community",
-      "rewrite": "/Community.html",
-      "statusCode": 200
+      "rewrite": "/Community.html"
     },
     {
       "route": "/package-options",
-      "rewrite": "/Packageoptions.html",
-      "statusCode": 200
+      "rewrite": "/Packageoptions.html"
     },
     {
       "route": "/sponsors",
-      "rewrite": "/sponsors.html",
-      "statusCode": 200
+      "rewrite": "/sponsors.html"
     },
     {
       "route": "/index.html",
