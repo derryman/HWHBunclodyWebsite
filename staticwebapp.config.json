@@ -2,62 +2,62 @@
   "routes": [
     {
       "route": "/",
-      "serve": "/index.html",
+      "rewrite": "/index.html",
       "statusCode": 200
     },
     {
       "route": "/about",
-      "serve": "/about.html",
+      "rewrite": "/about.html",
       "statusCode": 200
     },
     {
       "route": "/contact",
-      "serve": "/contact.html",
+      "rewrite": "/contact.html",
       "statusCode": 200
     },
     {
       "route": "/club-development",
-      "serve": "/ClubDev.html",
+      "rewrite": "/ClubDev.html",
       "statusCode": 200
     },
     {
       "route": "/club-history",
-      "serve": "/ClubHistory.html",
+      "rewrite": "/ClubHistory.html",
       "statusCode": 200
     },
     {
       "route": "/gallery",
-      "serve": "/Gallery.html",
+      "rewrite": "/Gallery.html",
       "statusCode": 200
     },
     {
       "route": "/mission",
-      "serve": "/Mission.html",
+      "rewrite": "/Mission.html",
       "statusCode": 200
     },
     {
       "route": "/colin-byrne-bursary",
-      "serve": "/ColinByrneBursary.html",
+      "rewrite": "/ColinByrneBursary.html",
       "statusCode": 200
     },
     {
       "route": "/one-club",
-      "serve": "/OneClub.html",
+      "rewrite": "/OneClub.html",
       "statusCode": 200
     },
     {
       "route": "/community",
-      "serve": "/Community.html",
+      "rewrite": "/Community.html",
       "statusCode": 200
     },
     {
       "route": "/package-options",
-      "serve": "/Packageoptions.html",
+      "rewrite": "/Packageoptions.html",
       "statusCode": 200
     },
     {
       "route": "/sponsors",
-      "serve": "/sponsors.html",
+      "rewrite": "/sponsors.html",
       "statusCode": 200
     },
     {
@@ -124,7 +124,7 @@
   "navigationFallback": {
     "rewrite": "/index.html",
     "exclude": [
-      "/*.{css,js,jpg,jpeg,png,gif,svg,webp,ico,woff,woff2,ttf,eot}",
+      "/*.{css,js,jpg,jpeg,png,gif,svg,webp,ico,woff,woff2,ttf,eot,pdf}",
       "/images/*.{png,jpg,jpeg,gif,svg,webp}",
       "/styles/*.css",
       "/scripts/*.js"
