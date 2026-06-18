@@ -2345,103 +2345,114 @@ html {
 
 /* One Club Page Styling */
 .one-club-content {
-  background: #f9f9f9;
+  background: #fff;
   border-radius: 12px;
-  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
-  padding: 30px;
-  line-height: 1.6;
-  text-align: center;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 36px 40px;
+  line-height: 1.7;
 }
 
 .one-club-content h1 {
   text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 20px;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 0 0 8px;
   color: #0a5909;
 }
 
-.one-club-content h2 {
-  text-align: center;
-  font-size: 2rem;
-  margin-bottom: 15px;
-  color: #0a5909;
-}
-
-.one-club-content h3 {
-  margin-top: 25px;
-  font-size: 1.4rem;
-  color: #0a5909;
-  text-align: left;
-}
-
-.one-club-content p {
-  margin: 15px 0;
-  text-align: left;
-  font-size: 1.1rem;
-  color: #333;
-}
-
-/* One Club team photo gallery */
-.oneclub-photos {
-  display: flex;
-  gap: 16px;
-  margin: 24px 0;
-  justify-content: center;
-}
-
-.oneclub-photo-item {
-  flex: 1;
-  max-width: 500px;
-  text-align: center;
-}
-
-.oneclub-photo-item img {
+/* LGFA photo on One Club page */
+.oneclub-lgfa-photo {
   width: 100%;
-  border-radius: 8px;
-  display: block;
+  max-width: 780px;
+  margin: 0 auto 36px;
+  text-align: center;
 }
 
-.oneclub-photo-item p {
+.oneclub-lgfa-photo img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.oneclub-lgfa-photo p {
   font-weight: 600;
   color: #0a5909;
-  margin-top: 8px;
-  text-align: center !important;
-  font-size: 0.95rem;
+  margin-top: 10px;
+  font-size: 1rem;
 }
 
-/* One Club steps list */
-.oneclub-steps {
-  text-align: left;
-  margin: 16px 0 0 20px;
-  padding: 0;
+/* 2026 Update section */
+.oneclub-update {
+  background: #f2faf2;
+  border-radius: 10px;
+  padding: 28px 30px;
+  margin-bottom: 32px;
 }
 
-.oneclub-steps > li {
-  margin-bottom: 16px;
-  font-size: 1.05rem;
-  color: #333;
-  line-height: 1.6;
+.oneclub-update h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0a5909;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #c8e6c8;
 }
 
-.oneclub-steps ul {
-  margin: 8px 0 0 20px;
-  padding: 0;
-}
-
-.oneclub-steps ul li {
-  margin-bottom: 6px;
+.oneclub-update > p {
   font-size: 1rem;
   color: #444;
-  line-height: 1.6;
+  margin: 0 0 18px;
+  line-height: 1.75;
+}
+
+/* Individual step blocks */
+.oneclub-step {
+  background: #fff;
+  border-left: 4px solid #0b4d0b;
+  border-radius: 0 8px 8px 0;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+.oneclub-step h3 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0a5909;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.oneclub-step p {
+  font-size: 1rem;
+  color: #333;
+  margin: 0 0 8px;
+  line-height: 1.7;
+}
+
+.oneclub-step p:last-child { margin-bottom: 0; }
+
+.oneclub-step ul {
+  margin: 4px 0 0 16px;
+  padding: 0;
+}
+
+.oneclub-step ul li {
+  font-size: 0.975rem;
+  color: #444;
+  margin-bottom: 5px;
+  line-height: 1.65;
 }
 
 @media (max-width: 768px) {
-  .oneclub-photos {
-    flex-direction: column;
+  .one-club-content {
+    padding: 24px 18px;
   }
 
-  .oneclub-photo-item {
-    max-width: 100%;
+  .oneclub-update {
+    padding: 20px 16px;
   }
 }
 
@@ -2449,16 +2460,18 @@ html {
 .club-logos {
   display: flex;
   justify-content: center;
-  gap: 40px;
-  margin: 30px 0;
+  gap: 32px;
+  margin: 20px 0 30px;
   flex-wrap: wrap;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e0e0e0;
 }
 
 .logo-container {
   text-align: center;
   flex: 1;
-  min-width: 200px;
-  max-width: 300px;
+  min-width: 160px;
+  max-width: 220px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2466,179 +2479,124 @@ html {
 
 .club-logo-image {
   width: 100%;
-  max-width: 180px;
-  height: 180px;
-  border-radius: 10px;
-  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  max-width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
   object-fit: contain;
-  background-color: white;
+  background-color: #fff;
+  border: 3px solid #e8f5e8;
 }
 
 .logo-caption {
   margin-top: 10px;
-  font-weight: bold;
+  font-weight: 700;
   color: #0a5909;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
 }
 
-/* One Club Introduction */
-.one-club-intro {
-  background: #e8f5e8;
-  border-radius: 10px;
-  padding: 20px;
-  margin: 20px 0;
-  border-left: 4px solid #0a5909;
-}
-
-.one-club-intro p {
-  text-align: center;
-  font-size: 1.2rem;
-  font-weight: bold;
-  color: #0a5909;
-  margin: 0;
-}
-
-/* SGI Statement */
+/* SGI Statement — styled as a formal external document */
 .sgi-statement {
-  text-align: left;
-  margin: 30px 0;
+  background: #f7f8f9;
+  border-radius: 10px;
+  padding: 28px 30px;
+  border: 1px solid #e0e4e0;
 }
 
 .sgi-statement h2 {
-  text-align: center;
-  font-size: 1.8rem;
-  color: #0a5909;
-  margin-bottom: 20px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #2c5f2c;
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
 }
 
 .sgi-statement h3 {
-  margin-top: 25px;
-  font-size: 1.4rem;
-  color: #0a5909;
-  text-align: left;
+  margin: 20px 0 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2c5f2c;
+}
+
+.sgi-statement p {
+  font-size: 0.97rem;
+  color: #444;
+  line-height: 1.75;
+  margin: 0 0 12px;
 }
 
 /* Core Principles List */
 .core-principles {
-  margin: 20px 0;
+  margin: 12px 0 16px;
   padding-left: 0;
   list-style: none;
 }
 
 .core-principles li {
-  margin: 15px 0;
-  padding: 15px;
-  background: #f0f8f0;
-  border-radius: 8px;
-  border-left: 4px solid #0a5909;
-  line-height: 1.5;
+  margin: 8px 0;
+  padding: 10px 14px;
+  background: #fff;
+  border-radius: 6px;
+  border-left: 3px solid #4a8f4a;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #444;
 }
 
 .core-principles li strong {
-  color: #0a5909;
-  font-size: 1.1rem;
+  color: #2c5f2c;
+  font-size: 0.95rem;
 }
 
 /* SGI Quote */
 .sgi-quote {
-  background: #f8f9fa;
-  border-left: 4px solid #0a5909;
-  padding: 20px;
-  margin: 30px 0;
-  border-radius: 8px;
+  background: #fff;
+  border-left: 4px solid #4a8f4a;
+  padding: 18px 20px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
   font-style: italic;
 }
 
 .sgi-quote p {
-  margin: 0 0 15px 0;
-  font-size: 1.1rem;
-  line-height: 1.6;
+  margin: 0 0 10px;
+  font-size: 0.97rem;
+  line-height: 1.7;
+  color: #444;
 }
 
 .sgi-quote cite {
   display: block;
   text-align: right;
-  font-weight: bold;
-  color: #0a5909;
+  font-weight: 600;
+  color: #2c5f2c;
   font-style: normal;
+  font-size: 0.875rem;
 }
 
 /* SGI Signature */
 .sgi-signature {
-  background: #e8f5e8;
-  padding: 15px;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  color: #555;
-  margin-top: 20px;
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 16px;
+  line-height: 1.6;
+  font-style: italic;
 }
 
 /* Mobile Responsive Styles for One Club Page */
 @media (max-width: 768px) {
-  .one-club-content {
-    padding: 20px 15px;
-  }
-  
-  .one-club-content h1 {
-    font-size: 2rem;
-  }
-  
-  .one-club-content h2 {
-    font-size: 1.6rem;
-  }
-  
-  .one-club-content h3 {
-    font-size: 1.2rem;
-  }
-  
-  .one-club-content p {
-    font-size: 1rem;
-  }
-  
   .club-logos {
-    flex-direction: column;
-    gap: 20px;
-    align-items: center;
+    gap: 16px;
   }
-  
-  .logo-container {
-    min-width: 200px;
-    max-width: 100%;
-  }
-  
+
   .club-logo-image {
-    max-width: 130px;
-    height: 130px;
+    max-width: 110px;
+    height: 110px;
   }
-  
-  .logo-caption {
-    font-size: 1rem;
-  }
-  
-  .one-club-intro p {
-    font-size: 1.1rem;
-  }
-  
-  .core-principles li {
-    padding: 12px;
-    margin: 10px 0;
-  }
-  
-  .core-principles li strong {
-    font-size: 1rem;
-  }
-  
-  .sgi-quote {
-    padding: 15px;
-  }
-  
-  .sgi-quote p {
-    font-size: 1rem;
-  }
-  
-  .sgi-signature {
-    font-size: 0.9rem;
-    padding: 12px;
+
+  .sgi-statement {
+    padding: 20px 16px;
   }
 }
 
