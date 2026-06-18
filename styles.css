@@ -2381,6 +2381,70 @@ html {
   color: #333;
 }
 
+/* One Club team photo gallery */
+.oneclub-photos {
+  display: flex;
+  gap: 16px;
+  margin: 24px 0;
+  justify-content: center;
+}
+
+.oneclub-photo-item {
+  flex: 1;
+  max-width: 500px;
+  text-align: center;
+}
+
+.oneclub-photo-item img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.oneclub-photo-item p {
+  font-weight: 600;
+  color: #0a5909;
+  margin-top: 8px;
+  text-align: center !important;
+  font-size: 0.95rem;
+}
+
+/* One Club steps list */
+.oneclub-steps {
+  text-align: left;
+  margin: 16px 0 0 20px;
+  padding: 0;
+}
+
+.oneclub-steps > li {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.oneclub-steps ul {
+  margin: 8px 0 0 20px;
+  padding: 0;
+}
+
+.oneclub-steps ul li {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .oneclub-photos {
+    flex-direction: column;
+  }
+
+  .oneclub-photo-item {
+    max-width: 100%;
+  }
+}
+
 /* Club Logos Section */
 .club-logos {
   display: flex;
@@ -2582,6 +2646,18 @@ html {
 .sponsors-content {
   text-align: center;
   padding: 40px 20px;
+}
+
+.sponsors-team-photo {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 30px;
+}
+
+.sponsors-team-photo img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
 }
 
 .coming-soon-message {
