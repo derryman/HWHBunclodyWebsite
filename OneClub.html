@@ -5,6 +5,176 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Club - HWH Bunclody GAA</title>
   <link rel="stylesheet" href="styles.css?v=5.1">
+  <style>
+    /* MOU Document Section */
+    .mou-wrapper {
+      margin: 32px 0;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+      overflow: hidden;
+      border: 1px solid #dce8dc;
+    }
+    .mou-banner {
+      background: linear-gradient(135deg, #0b4d0b 0%, #1a6b1a 100%);
+      color: #fff;
+      padding: 20px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .mou-banner h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .mou-banner-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .mou-upload-stamp {
+      font-size: 0.82rem;
+      opacity: 0.88;
+      font-style: italic;
+    }
+    .mou-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.18);
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.6);
+      border-radius: 6px;
+      padding: 7px 15px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .mou-download-btn:hover {
+      background: rgba(255,255,255,0.32);
+      color: #fff;
+      text-decoration: none;
+    }
+    .mou-document {
+      padding: 28px 36px 36px;
+    }
+    .mou-doc-title {
+      text-align: center;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #e0ece0;
+    }
+    .mou-doc-title h3 {
+      font-size: 1.4rem;
+      color: #0b4d0b;
+      margin: 0 0 4px;
+    }
+    .mou-doc-title .mou-irish {
+      font-size: 0.85rem;
+      color: #555;
+      font-style: italic;
+      margin: 4px 0 10px;
+    }
+    .mou-doc-title .mou-adopted {
+      font-size: 0.88rem;
+      color: #444;
+      margin: 0 0 8px;
+    }
+    .mou-doc-title .mou-motto {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #1a6b1a;
+      margin: 0;
+    }
+    .mou-quote {
+      background: #f0f7f0;
+      border-left: 4px solid #1a6b1a;
+      padding: 14px 20px;
+      margin: 0 0 24px;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: #333;
+      font-size: 0.95rem;
+    }
+    .mou-section-block {
+      margin-bottom: 20px;
+    }
+    .mou-section-block h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0b4d0b;
+      margin: 0 0 6px;
+      border-bottom: 1px solid #e0ece0;
+      padding-bottom: 4px;
+    }
+    .mou-section-block p {
+      margin: 0 0 8px;
+      color: #333;
+      font-size: 0.93rem;
+      line-height: 1.6;
+    }
+    .mou-section-block ul {
+      margin: 4px 0 8px 20px;
+      padding: 0;
+      color: #333;
+      font-size: 0.93rem;
+      line-height: 1.6;
+    }
+    .mou-section-block ul ul {
+      margin-top: 4px;
+    }
+    .mou-divider {
+      border: none;
+      border-top: 2px solid #e0ece0;
+      margin: 24px 0;
+    }
+    .mou-declaration {
+      background: #f0f7f0;
+      border: 1.5px solid #1a6b1a;
+      border-radius: 8px;
+      padding: 14px 20px;
+      text-align: center;
+      font-weight: 700;
+      color: #0b4d0b;
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+    }
+    .mou-signatories {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 0.9rem;
+    }
+    .mou-signatories thead tr {
+      background: #0b4d0b;
+      color: #fff;
+    }
+    .mou-signatories th, .mou-signatories td {
+      padding: 10px 14px;
+      text-align: left;
+      border: 1px solid #d0e4d0;
+    }
+    .mou-signatories tbody tr:nth-child(even) {
+      background: #f5faf5;
+    }
+    .mou-sig-date {
+      white-space: nowrap;
+      color: #555;
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      .mou-document { padding: 18px 16px 24px; }
+      .mou-banner { padding: 16px 18px; }
+      .mou-banner h2 { font-size: 1rem; }
+      .mou-signatories th, .mou-signatories td { padding: 8px 8px; font-size: 0.82rem; }
+    }
+  </style>
 </head>
 <body>
   <!-- Header -->
@@ -121,6 +291,177 @@
         <img src="lgfateam.png" alt="HWH Bunclody LGFA 2026">
         <p>HWH Bunclody LGFA Sporting Their New One Club Jerseys</p>
       </div>
+
+      <!-- One Club Charter & MOU -->
+      <div class="mou-wrapper">
+        <div class="mou-banner">
+          <h2>One Club Charter &amp; Memorandum of Understanding</h2>
+          <div class="mou-banner-meta">
+            <span class="mou-upload-stamp">&#128197; Uploaded: December 2025</span>
+            <a href="/One Clube MOU.pdf" class="mou-download-btn" download="HWH_Bunclody_One_Club_MOU.pdf">&#8681; Download PDF</a>
+          </div>
+        </div>
+
+        <div class="mou-document">
+
+          <div class="mou-doc-title">
+            <h3>Half Way House Bunclody GAA, LGFA &amp; Camogie Club</h3>
+            <p class="mou-irish">Cairt agus Meabhrán Tuisceana Chlub Aonair Tig Leath Slí Bun Clóidighe</p>
+            <p class="mou-adopted">Adopted by the Executive Committees on <strong>4 December 2025</strong></p>
+            <p class="mou-motto">One Club. One Community. Equal Opportunity for All.</p>
+          </div>
+
+          <div class="mou-quote">
+            "The aim of this Charter is to provide a level playing field for all members of the Club regardless of gender, age, ability, playing code or association."
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Foreword</h4>
+            <p>We recognise that the strength of Half Way House Bunclody lies in our unity. This Charter establishes our commitment to operate as one integrated club community.</p>
+            <p>Half Way House Bunclody acknowledges that the success of one section of the Club is the success of the entire organisation. Decisions shall be taken with regard to fairness, sustainability and the provision of equal opportunities. Members, regardless of gender or association, shall be treated with dignity and respect. The Club will actively promote inclusion, encourage participation and foster a culture where everyone feels valued and supported.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Purpose</h4>
+            <p>The purpose of this Charter is to provide a framework through which the GAA, LGFA and Camogie clubs work collaboratively in the best interests of all members.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Statement of Equality</h4>
+            <p>The aim of this Charter is to provide a level playing field for all members of the Club regardless of gender, age, ability, playing code or association.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Vision</h4>
+            <p>To be one club family, united in purpose and committed to providing equal opportunities for all members to participate, develop and succeed.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Mission</h4>
+            <p>To foster a welcoming, inclusive and ambitious environment where all members can thrive.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Values</h4>
+            <p>Respect, inclusion, community, excellence, collaboration and accountability shall guide all decisions.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Integrated Governance</h4>
+            <p>The clubs shall operate under a One Club approach indefinitely, recognising constitutional obligations while governing collaboratively.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>One Club Leadership Forum</h4>
+            <p>A leadership forum shall coordinate strategy, facilities, communications and major initiatives.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Strategic Planning</h4>
+            <p>A shared strategic plan shall guide the long-term development of the Club.</p>
+            <p>The following outlines the plan for the upcoming 2026 season for the Bunclody Camogie Club with a view to improving the collaboration and working relationships between the codes, Camogie Club, GAA and LGFA.</p>
+            <p>A Camogie EGM was planned for early January 2026, where the following motions were proposed and discussed — forming a major step in the transition to the One Club Model:</p>
+            <ul>
+              <li>Change the name of the Camogie club from Bunclody Camogie Club to <strong>HWH Bunclody Camogie Club</strong>.</li>
+              <li>Change the Camogie crest to the <strong>HWH Bunclody GAA Crest</strong>.</li>
+              <li>Change the Camogie playing colours from maroon/white to the colours of HWH Bunclody GAA and HWH Bunclody LGFA.</li>
+              <li>Investigate the possibility of a dual Camogie and LGFA crest to feature on new jerseys, so they could be worn for both codes.</li>
+            </ul>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Facilities</h4>
+            <p>Facilities shall be allocated fairly, transparently and in the interests of member welfare.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Finance</h4>
+            <p>The clubs shall work together in pursuit of sustainable financial stewardship.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Fundraising</h4>
+            <p>Joint fundraising initiatives shall be promoted for the benefit of the wider Club. The One Club Committee will continue to organise and plan fundraising events for the year, to avoid too many events in close proximity to each other.</p>
+            <p>The senior officers of all three clubs have come together for major fundraising events, including: the Christmas Draw, The Quiz Night, The Boxing Event, The Model County Draw, The Duck Race, The Patronage Package Scheme, and the <em>Gaelic Mothers and Others</em> tournament.</p>
+            <p>During the Gaelic Mothers and Others tournament, the grounds are dedicated to the ladies and set up as a Kids fun day, with many GAA members helping to organise the event.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Coaching</h4>
+            <p>Coach education and excellence in player development shall be supported. Following on from the 2025 season success, the LGFA and Camogie will collaborate in appointing a joint adult management team for both codes.</p>
+            <p>Other coaching initiatives involving all three codes:</p>
+            <ul>
+              <li>A Winter League for a mixed-age Camogie/Football tournament.</li>
+              <li>Continue to run the <em>Mini All-Ireland</em> — a mixed (male/female) underage indoor tournament.</li>
+              <li>One Club skill sessions and Player Development — senior players from all codes coaching the younger generation. This was hugely enjoyed and beneficial in 2025, allowing girls and boys to train with their senior role models within the club.</li>
+              <li>Seek player feedback from all codes on further One Club initiatives.</li>
+              <li>A One Club pre-season training plan in the local gym, allowing Camogie, LGFA and GAA to train together — including those participating in the boxing tournament in April 2026.</li>
+              <li><em>Coach the Coach</em> sessions in 2026, to improve the skills and confidence of all coaches.</li>
+              <li>Presentations on nutrition, player welfare and recovery in 2026.</li>
+            </ul>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Dual Players</h4>
+            <p>The needs of dual players shall be respected and supported.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Communications</h4>
+            <p>The Club shall promote a unified identity and celebrate achievements equally.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Community</h4>
+            <p>The Club recognises its role in strengthening community bonds. All three groups actively participate in the organisation of the Darkness into Light Event and The Turkey Trot on St. Stephen's Day for the Daycare Centre.</p>
+            <p>The three codes will continue to organise a Halloween &amp; Christmas film night in the indoor arena for younger members (boys and girls).</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Dispute Resolution</h4>
+            <p>Issues shall be resolved through dialogue, mediation and respect.</p>
+          </div>
+
+          <div class="mou-section-block">
+            <h4>Monitoring</h4>
+            <p>The Charter shall be reviewed annually and progress reported. As progress is made with the aspirational steps outlined in this Charter, HWH Bunclody will publish updates on the club website.</p>
+          </div>
+
+          <hr class="mou-divider">
+
+          <div class="mou-declaration">
+            One Club Declaration — We commit to leading collaboratively in the best interests of all members.
+          </div>
+
+          <table class="mou-signatories">
+            <thead>
+              <tr>
+                <th>Club</th>
+                <th>Chairperson</th>
+                <th>Date Signed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Half Way House Bunclody GAA Club</td>
+                <td>Frank Burke</td>
+                <td class="mou-sig-date">4 December 2025</td>
+              </tr>
+              <tr>
+                <td>Half Way House Bunclody Camogie Club</td>
+                <td>Alan Tully</td>
+                <td class="mou-sig-date">4 December 2025</td>
+              </tr>
+              <tr>
+                <td>Half Way House Bunclody LGFA Club</td>
+                <td>Brian Kavanagh</td>
+                <td class="mou-sig-date">4 December 2025</td>
+              </tr>
+            </tbody>
+          </table>
+
+        </div><!-- /.mou-document -->
+      </div><!-- /.mou-wrapper -->
 
       <!-- 2026 One Club Update -->
       <div class="oneclub-update">
