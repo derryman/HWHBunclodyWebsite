@@ -49,16 +49,15 @@ This website is configured for deployment to Azure Static Web Apps with automate
 ├── index.html              # Homepage
 ├── about.html              # About page
 ├── contact.html            # Contact information
-├── ClubDev.html            # Club Development
 ├── ClubHistory.html        # Club History
 ├── Gallery.html            # Photo Gallery
 ├── Mission.html            # Club Mission
 ├── ColinByrneBursary.html  # Colin Byrne Bursary
 ├── OneClub.html           # One Club initiative
 ├── Community.html         # Community involvement
-├── Packageoptions.html    # Package options
 ├── styles.css             # Main stylesheet
 ├── staticwebapp.config.json # Azure Static Web Apps config
+├── archive/               # Retired pages kept offline (not linked or deployed), e.g. the former Club Development/patronage pages
 └── .github/workflows/     # GitHub Actions workflow
 ```
 

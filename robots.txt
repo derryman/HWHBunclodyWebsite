@@ -8,16 +8,15 @@ Sitemap: https://www.hwhbunclodygaa.ie/sitemap.xml
 Disallow: /CB Bursary/
 Disallow: /Community/
 Disallow: /Images of Teams/
+Disallow: /archive/
 
 # Allow access to main pages
 Allow: /index.html
 Allow: /about.html
 Allow: /contact.html
-Allow: /ClubDev.html
 Allow: /ClubHistory.html
 Allow: /ColinByrneBursary.html
 Allow: /Community.html
 Allow: /Gallery.html
 Allow: /Mission.html
 Allow: /OneClub.html
-Allow: /Packageoptions.html

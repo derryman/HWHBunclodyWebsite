@@ -13,10 +13,6 @@
       "rewrite": "/contact.html"
     },
     {
-      "route": "/club-development",
-      "rewrite": "/ClubDev.html"
-    },
-    {
       "route": "/club-history",
       "rewrite": "/ClubHistory.html"
     },
@@ -41,10 +37,6 @@
       "rewrite": "/Community.html"
     },
     {
-      "route": "/package-options",
-      "rewrite": "/Packageoptions.html"
-    },
-    {
       "route": "/sponsors",
       "rewrite": "/sponsors.html"
     },
@@ -61,11 +53,6 @@
     {
       "route": "/contact.html",
       "redirect": "/contact",
-      "statusCode": 301
-    },
-    {
-      "route": "/ClubDev.html",
-      "redirect": "/club-development",
       "statusCode": 301
     },
     {
@@ -104,9 +91,8 @@
       "statusCode": 301
     },
     {
-      "route": "/Packageoptions.html",
-      "redirect": "/package-options",
-      "statusCode": 301
+      "route": "/archive/*",
+      "statusCode": 404
     }
   ],
   "navigationFallback": {
