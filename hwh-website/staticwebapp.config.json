@@ -1,0 +1,19 @@
+{
+  "routes": [
+    { "route": "/index.html", "redirect": "/", "statusCode": 301 },
+    { "route": "/ClubHistory.html", "redirect": "/club-history", "statusCode": 301 },
+    { "route": "/Mission.html", "redirect": "/mission", "statusCode": 301 },
+    { "route": "/OneClub.html", "redirect": "/one-club", "statusCode": 301 },
+    { "route": "/Community.html", "redirect": "/community", "statusCode": 301 },
+    { "route": "/ColinByrneBursary.html", "redirect": "/colin-byrne-bursary", "statusCode": 301 },
+    { "route": "/Gallery.html", "redirect": "/gallery", "statusCode": 301 },
+    { "route": "/package-options", "redirect": "/club-development", "statusCode": 302 }
+  ],
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html" }
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN"
+  }
+}
